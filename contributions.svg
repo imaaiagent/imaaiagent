@@ -1,30 +1,30 @@
-<svg width="850" height="150" viewBox="0 0 850 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open-source contributions: no contributions yet" class="oss-card-cxt7q4e1u" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg width="850" height="150" viewBox="0 0 850 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open-source contributions: no contributions yet" class="oss-card-cmmly3h64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title>Open-source contributions</title>
   <desc>No open-source contributions found for imaaiagent</desc>
   <style>
-    .oss-card-cxt7q4e1u .bg-start { stop-color: #1a1b26; }
-    .oss-card-cxt7q4e1u .bg-end { stop-color: #24283b; }
-    .oss-card-cxt7q4e1u .card-bg { fill: #2d3348; }
-    .oss-card-cxt7q4e1u .card-border { stroke: #414868; }
-    .oss-card-cxt7q4e1u .icon-bg { fill: #414868; }
-    .oss-card-cxt7q4e1u .title-text { fill: #c0caf5; }
-    .oss-card-cxt7q4e1u .subtitle-text { fill: #9ece6a; }
-    .oss-card-cxt7q4e1u .subtitle-icon { fill: #9ece6a; }
-    .oss-card-cxt7q4e1u .card-title { fill: #c0caf5; }
-    .oss-card-cxt7q4e1u .pr-number { fill: #7aa2f7; }
-    .oss-card-cxt7q4e1u .card-text { fill: #565f89; }
-    .oss-card-cxt7q4e1u .badge-bg { fill: #9ece6a; }
-    .oss-card-cxt7q4e1u .badge-text { fill: #1a1b26; }
-    .oss-card-cxt7q4e1u .date-icon { fill: #9ece6a; }
-    .oss-card-cxt7q4e1u .date-text { fill: #565f89; }
+    .oss-card-cmmly3h64 .bg-start { stop-color: #1a1b26; }
+    .oss-card-cmmly3h64 .bg-end { stop-color: #24283b; }
+    .oss-card-cmmly3h64 .card-bg { fill: #2d3348; }
+    .oss-card-cmmly3h64 .card-border { stroke: #414868; }
+    .oss-card-cmmly3h64 .icon-bg { fill: #414868; }
+    .oss-card-cmmly3h64 .title-text { fill: #c0caf5; }
+    .oss-card-cmmly3h64 .subtitle-text { fill: #9ece6a; }
+    .oss-card-cmmly3h64 .subtitle-icon { fill: #9ece6a; }
+    .oss-card-cmmly3h64 .card-title { fill: #c0caf5; }
+    .oss-card-cmmly3h64 .pr-number { fill: #7aa2f7; }
+    .oss-card-cmmly3h64 .card-text { fill: #565f89; }
+    .oss-card-cmmly3h64 .badge-bg { fill: #9ece6a; }
+    .oss-card-cmmly3h64 .badge-text { fill: #1a1b26; }
+    .oss-card-cmmly3h64 .date-icon { fill: #9ece6a; }
+    .oss-card-cmmly3h64 .date-text { fill: #565f89; }
   </style>
   <defs>
-    <linearGradient id="bgGrad-cxt7q4e1u" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgGrad-cmmly3h64" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" class="bg-start"/>
       <stop offset="100%" class="bg-end"/>
     </linearGradient>
   </defs>
-  <rect width="850" height="150" fill="url(#bgGrad-cxt7q4e1u)" rx="16"/>
+  <rect width="850" height="150" fill="url(#bgGrad-cmmly3h64)" rx="16"/>
   <text class="title-text" x="30" y="45" font-size="22" font-weight="700">
     Open-source contributions
   </text>
